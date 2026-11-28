@@ -1,20 +1,26 @@
 # SSLC Smart Learning Promo Website
 
-A responsive promotional landing page for the Karnataka SSLC Maths AI and Science AI Teacher Android learning projects.
+Responsive promotional landing page for the independent Karnataka SSLC Maths AI and Science AI Teacher Android learning projects.
 
-## Cloudflare Pages setup
+## Cloudflare Pages
+- Production branch: `main`
 - Framework preset: **None**
 - Build command: leave blank
 - Build output directory: `/` (repository root)
 - Root directory: leave blank
-- Production branch: `main`
 
-This is a static HTML site; no build step is required.
+This is a static HTML site; no build step is required. Each commit to `main` should trigger a deployment when the Cloudflare Pages Git integration is connected.
+
+## Real app screenshots
+The gallery in `index.html` uses the actual uploaded phone screenshots stored in the repository root:
+- Maths: `03_study-center.png`, `08_video1.png`, `10_ai-teacher1.png`, `12_pyq.png`
+- Science: `19_study-center.png`, `26_ai-teacher.png`, `27_pyqs.png`, `29_lab1.png`, `31_digrams.png`
+
+Tap a screenshot in the gallery to open the full-size image.
 
 ## Before public launch
-1. Upload the actual phone screenshots to `assets/screenshots/` and replace the illustrative preview panels in `index.html` with those images.
-2. Add verified public APK release URLs to the Maths and Science download buttons.
-3. Replace the empty contact mailto target with an approved contact address.
-4. Verify all download links and the page on mobile before sharing with schools.
+1. Add verified public APK release URLs when installable builds are published.
+2. Replace the school-contact destination with an approved contact email if one is to be displayed.
+3. Check the deployed page on desktop and mobile.
 
 The page does not claim government affiliation or endorsement.
